@@ -57,21 +57,6 @@ I'm a full-stack developer with experience shipping production web applications 
 | [**react-tanstack-query**](https://github.com/Snehal1001/react-tanstack-query) | Server-state management patterns (caching, invalidation, background refetch) using TanStack Query | React · TanStack Query |
 | [**react_1**](https://github.com/Snehal1001/react_1) | A Vite + React todo app, deployed on Vercel | React · Vite |
 
-> 📌 Pin your strongest 4–6 repos on your GitHub profile (top-right "Customize your pins") so this table matches what's pinned.
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Snehal1001&show_icons=true&theme=default&hide_border=true" alt="Snehal's GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Snehal1001&hide_border=true" alt="Snehal's GitHub Streak" height="165"/>
-</p>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Snehal1001&layout=compact&hide_border=true" alt="Top Languages" height="165"/>
-</p>
-
 ---
 
 ### 📫 Let's Connect
